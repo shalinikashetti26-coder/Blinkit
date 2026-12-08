@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshMarket - Contact Us</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eaf7e9;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background: #188b2b;
+            color: white;
+            padding: 18px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-links a:hover {
+            color: #c9ffc9;
+        }
+
+        /* CONTACT SECTION */
+
+        .contact-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+            padding: 45px 6%;
+        }
+
+        /* LEFT IMAGE */
+
+        .contact-image {
+            width: 55%;
+        }
+
+        .contact-image img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        /* RIGHT FORM */
+
+        .contact-form {
+            width: 45%;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0002;
+        }
+
+        .contact-form h2 {
+            color: #188b2b;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .contact-form p {
+            text-align: center;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .contact-form label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 7px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .contact-form textarea {
+            height: 90px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 20px;
+            background: #188b2b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background: #106b20;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #188b2b;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media(max-width: 700px) {
+
+            .navbar {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .nav-links {
+                width: 100%;
+                justify-content: space-between;
+                gap: 10px;
+            }
+
+            .contact-container {
+                flex-direction: column;
+                padding: 20px;
+            }
+
+            .contact-image,
+            .contact-form {
+                width: 100%;
+            }
+
+            .contact-image img {
+                height: 280px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            🥬 FreshMarket
+        </div>
+
+        <nav class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="products.html">Products</a>
+
+            <a href="#">Cart</a>
+
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTACT PAGE -->
+
+    <section class="contact-container">
+
+        <!-- LEFT SIDE IMAGE -->
+
+        <div class="contact-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=900"
+                alt="Fresh vegetables and groceries">
+
+        </div>
+
+
+        <!-- RIGHT SIDE FORM -->
+
+        <div class="contact-form">
+
+            <h2>Contact Us</h2>
+
+            <p>Reach Out Anytime!</p>
+
+            <form id="contactForm">
+
+                <label>Your Name</label>
+
+                <input
+                    type="text"
+                    placeholder="Enter your name"
+                    required>
+
+
+                <label>Email Address</label>
+
+                <input
+                    type="email"
+                    placeholder="Enter your email"
+                    required>
+
+
+                <label>Phone Number</label>
+
+                <input
+                    type="tel"
+                    placeholder="Enter phone number"
+                    required>
+
+
+                <label>Subject</label>
+
+                <input
+                    type="text"
+                    placeholder="Enter subject">
+
+
+                <label>Your Message</label>
+
+                <textarea
+                    placeholder="Write your message"
+                    required></textarea>
+
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>🥬 FreshMarket</h3>
+
+        <p>Fresh Groceries Delivered to Your Doorstep</p>
+
+        <p>Hyderabad, Telangana, India</p>
+
+        <p>© 2026 FreshMarket. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        const form = document.getElementById("contactForm");
+
+        form.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            alert("Thank you! Your message has been submitted successfully.");
+
+            form.reset();
+
+        });
+
+    </script>
+
+</body>
+</html>
